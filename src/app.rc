@@ -1,0 +1,27 @@
+#include <winres.h>
+#pragma code_page(65001)
+1 ICON "PowerSankey.ico"
+1 VERSIONINFO
+ FILEVERSION 2,1,0,0
+ PRODUCTVERSION 2,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+   BLOCK "080404b0"
+   BEGIN
+      VALUE "FileDescription", "PowerSankey · 实时功耗与电费"
+      VALUE "ProductName", "PowerSankey for Windows"
+      VALUE "FileVersion", "2.1.0"
+      VALUE "ProductVersion", "2.1.0"
+      VALUE "OriginalFilename", "PowerSankey.exe"
+   END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+   VALUE "Translation", 0x804, 1200
+ END
+END

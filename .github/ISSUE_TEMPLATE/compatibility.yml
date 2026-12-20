@@ -1,0 +1,29 @@
+name: Hardware compatibility / 硬件兼容
+description: Missing readings, unexpected values, or startup problems / 缺少读数或启动失败
+title: "[Compatibility] "
+body:
+  - type: input
+    id: build
+    attributes:
+      label: App version and architecture / 应用版本与架构
+      placeholder: 2.1.0, win-x64 portable
+    validations:
+      required: true
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: What did you see? / 实际现象和复现步骤
+      description: Include AC or battery mode and whether the GPU is asleep. Avoid sharing personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: machine
+    attributes:
+      label: Optional compatibility report / 可选兼容性报告
+      description: Review the text exported from 传感器 → 兼容诊断. Do not attach bills, logs, settings, account IDs or serial numbers.
+      render: text
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference measurement / 对照数据
+      description: If available, describe the reference sensor and its measurement interval. Distinguish wall input from battery discharge and component estimates.

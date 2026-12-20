@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Version>2.1.0</Version>
+    <Product>PowerSankey for Windows</Product>
+    <AssemblyTitle>PowerSankey</AssemblyTitle>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>zh-Hans;en</SatelliteResourceLanguages>
+    <Deterministic>true</Deterministic>
+    <AssemblyName>PowerSankey.Panel</AssemblyName>
+    <RootNamespace>Watts</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>PowerSankey.ico</ApplicationIcon>
+    <ApplicationManifest>panel.manifest</ApplicationManifest>
+    <RollForward>Major</RollForward>
+    <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="PowerSankey.ico" /></ItemGroup>
+</Project>
