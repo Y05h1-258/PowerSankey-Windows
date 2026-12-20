@@ -15,7 +15,7 @@ try{
         if(!$n.StartsWith("$base/") -or $n.Contains('../') -or $n -match '(^|/)lab/|\.sqlite|\.csv|\.ini$|\.log$|window\.txt|wall-watts\.txt'){throw "Unexpected file: $n"}
         $index[$n.Substring($base.Length+1)]=$f
     }
-    $required=@('PowerSankey.exe','panel/PowerSankey.Panel.exe','panel/PowerSankey.Panel.dll','panel/PowerSankey.Panel.runtimeconfig.json','install.ps1','NOTICE.md','使用说明.txt')
+    $required=@('PowerSankey.exe','panel/PowerSankey.Panel.exe','panel/PowerSankey.Panel.dll','panel/PowerSankey.Panel.runtimeconfig.json','install.ps1','NOTICE.md','LICENSE','使用说明.txt')
     if(!$FrameworkDependent){$required+=@('panel/coreclr.dll','panel/PresentationFramework.dll','netcore-LICENSE.TXT','windowsdesktop-LICENSE')}
     foreach($f in $required){if(!$index.ContainsKey($f)){throw "Missing $f"}}
     foreach($f in 'PowerSankey.exe','panel/PowerSankey.Panel.exe'){

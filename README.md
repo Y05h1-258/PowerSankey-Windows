@@ -66,3 +66,7 @@
 偏好、账本与日志在 `%LOCALAPPDATA%\PowerSankey`。应用不会自动上传监测数据。请勿提交自己的账本、CSV、配置、日志和测试截图。
 
 交互灵感来自 [luyexuan0319/PowerSankey](https://github.com/luyexuan0319/PowerSankey)。本项目独立实现 Windows 采样、计费和界面，与原 macOS 项目无官方隶属关系。第三方运行时说明见 [NOTICE](NOTICE.md)。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。第三方组件沿用各自的许可证，详见 [NOTICE](NOTICE.md)。

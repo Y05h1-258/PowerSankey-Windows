@@ -31,7 +31,7 @@ if(!$SkipTests){
 Invoke-PowerBuild native $native
 Invoke-PowerBuild ui (Join-Path $stage 'panel')
 Copy-Item -LiteralPath "$native\PowerSankey.exe" -Destination $stage -Force
-Copy-Item -LiteralPath "$PSScriptRoot\docs\使用说明.txt","$PSScriptRoot\scripts\install.ps1","$PSScriptRoot\NOTICE.md" -Destination $stage -Force
+Copy-Item -LiteralPath "$PSScriptRoot\docs\使用说明.txt","$PSScriptRoot\scripts\install.ps1","$PSScriptRoot\NOTICE.md","$PSScriptRoot\LICENSE" -Destination $stage -Force
 if(!$FrameworkDependent){
     # Keep the runtime notices with the binaries. Resolve the exact restored packages from the SDK assets.
     $assets=Get-Content "$src\obj\project.assets.json" -Raw|ConvertFrom-Json -AsHashtable

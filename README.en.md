@@ -33,3 +33,7 @@ Target platforms are supported desktop Windows 10 and 11 versions. x86 and x64 h
 Data lives in `%LOCALAPPDATA%\PowerSankey`. Exit the tray process before backing up the folder. Never share your database, settings, bills or raw logs in bug reports.
 
 Inspired by the macOS project [luyexuan0319/PowerSankey](https://github.com/luyexuan0319/PowerSankey). This is an independent Windows implementation. The images above use illustrative data. See [NOTICE](NOTICE.md).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party components retain their respective licenses. See [NOTICE](NOTICE.md).

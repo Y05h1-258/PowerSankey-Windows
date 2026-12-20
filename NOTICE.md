@@ -4,4 +4,4 @@ An independent Windows implementation inspired by the power-flow idea of [luyexu
 
 The portable distributions bundle Microsoft .NET and WPF. See the accompanying runtime license and third-party notices. The system provides WinSQLite and optional driver APIs such as NVIDIA NVML. LibreHardwareMonitor is optional and distributed separately by its maintainers.
 
-No license for this repository's own source code is granted by the third-party runtime licenses.
+This project's original code is available under the [MIT License](LICENSE). Third-party components retain their respective licenses.

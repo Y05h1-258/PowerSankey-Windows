@@ -25,7 +25,7 @@ if((Test-Path -LiteralPath $link) -and ($ws.CreateShortcut($link).TargetPath -no
 if(!(Test-Path -LiteralPath $run)){New-Item -Path $run -Force|Out-Null}
 $was=(Get-Item -LiteralPath $run).GetValue('PowerSankey')
 if($was -and $was -notin @(('"' + $old + '" --background'),('"' + $main + '" --background'))){throw 'Another startup entry already uses this name.'}
-$files=Get-ChildItem -LiteralPath $source -Force -File|Where-Object { $_.Name -in @('PowerSankey.exe','NOTICE.md','windowsdesktop-LICENSE') -or $_.Extension -eq '.txt' }
+$files=Get-ChildItem -LiteralPath $source -Force -File|Where-Object { $_.Name -in @('PowerSankey.exe','NOTICE.md','LICENSE','windowsdesktop-LICENSE') -or $_.Extension -eq '.txt' }
 if($files.Name -contains 'window.txt' -or $files.Name -contains 'wall-watts.txt'){throw 'Extract to a clean directory first.'}
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){
